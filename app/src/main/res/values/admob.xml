@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Pravi AdMob ID-jevi (aplikacija „Benelux Road Info“ ~2914493741, napravljena 26.11.2026 kao nepovezana).
+    <!-- 02.12.2026 prebačeno na AdMob aplikaciju povezanu sa Play-om ~6002464150 (stara nepovezana ~2914493741 ostaje, sakriti posle produkcije).
+          Pravi AdMob ID-jevi (aplikacija „Benelux Road Info“ ~6002464150, napravljena 26.11.2026 kao nepovezana).
          Debug verzija koristi Google-ove probne ID-jeve iz src/debug/res/values/admob.xml. -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~2914493741</string>
-    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/8965604613</string>
+    <string name="admob_app_id" translatable="false">ca-app-pub-7920431183682527~6002464150</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-7920431183682527/9221161035</string>
     <!-- interstitial pri otvaranju autoputa (od trećeg svako treće, najviše 1 u 3 min, nikad u Vožnji) -->
-    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/3301506558</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-7920431183682527/3525981229</string>
 </resources>
