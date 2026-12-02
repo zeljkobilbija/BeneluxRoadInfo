@@ -1,0 +1,12 @@
+<en-US>
+Driving mode now shows the distance to the next exit, service area or fuel station next to “You are here”, counting down as you drive. Minor improvements.
+</en-US>
+<nl-NL>
+In de rijmodus staat naast ‘U bent hier’ nu de afstand tot de volgende afslag, verzorgingsplaats of tankstation, die tijdens het rijden aftelt. Kleine verbeteringen.
+</nl-NL>
+<fr-FR>
+En mode conduite, la distance jusqu'à la prochaine sortie, aire ou station-service s'affiche désormais à côté de « Vous êtes ici » et diminue pendant le trajet. Petites améliorations.
+</fr-FR>
+<de-DE>
+Im Fahrmodus steht neben „Sie sind hier“ jetzt die Entfernung zur nächsten Ausfahrt, Raststätte oder Tankstelle – sie zählt während der Fahrt herunter. Kleinere Verbesserungen.
+</de-DE>
